@@ -1,7 +1,7 @@
 {
   "name": "mio-world-assets",
   "version": "1.0.0",
-  "updatedAt": 1795601287464,
+  "updatedAt": 1795892260034,
   "components": [
     {
       "id": "comp_academy_corridor_v1",
@@ -56836,6 +56836,111 @@
       "height": 96,
       "version": 1,
       "updatedAt": 1795601287464
+    },
+    {
+      "id": "comp_lz_mafu_gatehouse_v1_v2",
+      "name": "马府乌漆门楼 v1 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_mafu_gatehouse_v1_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "ch04-final",
+        "song-jiangnan",
+        "tier-s",
+        "ch04-shared-kit",
+        "bld-mech-v2",
+        "derived:comp_lz_mafu_gatehouse_v1"
+      ],
+      "width": 240,
+      "height": 208,
+      "version": 1,
+      "updatedAt": 1795892245994
+    },
+    {
+      "id": "comp_lz_mafu_high_wall_v1_v2",
+      "name": "马府清水砖高墙 v1 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_mafu_high_wall_v1_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "ch04-final",
+        "song-jiangnan",
+        "tier-a",
+        "ch04-shared-kit",
+        "bld-mech-v2",
+        "derived:comp_lz_mafu_high_wall_v1"
+      ],
+      "width": 240,
+      "height": 144,
+      "version": 1,
+      "updatedAt": 1795892251558
+    },
+    {
+      "id": "comp_lz_ch04_ma_courtyard_high_wall_w_v1_v2",
+      "name": "马府清水砖高墙（西段） v1 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_ch04_ma_courtyard_high_wall_w_v1_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "ch04-final",
+        "song-jiangnan",
+        "tier-a",
+        "scene-ma_gate",
+        "bld-mech-v2",
+        "derived:comp_lz_ch04_ma_courtyard_high_wall_w_v1"
+      ],
+      "width": 224,
+      "height": 144,
+      "version": 1,
+      "updatedAt": 1795892252678
+    },
+    {
+      "id": "comp_lz_mafu_bazi_wall_w_v1_v2",
+      "name": "马府八字墙（西） v1 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_mafu_bazi_wall_w_v1_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "ch04-final",
+        "song-jiangnan",
+        "tier-a",
+        "ch04-shared-kit",
+        "bld-mech-v2",
+        "derived:comp_lz_mafu_bazi_wall_w_v1"
+      ],
+      "width": 80,
+      "height": 96,
+      "version": 1,
+      "updatedAt": 1795892259434
+    },
+    {
+      "id": "comp_lz_mafu_bazi_wall_e_v1_v2",
+      "name": "马府八字墙（东） v1 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_mafu_bazi_wall_e_v1_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "ch04-final",
+        "song-jiangnan",
+        "tier-a",
+        "ch04-shared-kit",
+        "bld-mech-v2",
+        "derived:comp_lz_mafu_bazi_wall_e_v1"
+      ],
+      "width": 80,
+      "height": 96,
+      "version": 1,
+      "updatedAt": 1795892260034
     }
   ],
   "maps": [
