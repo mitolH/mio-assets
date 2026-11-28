@@ -45,7 +45,7 @@
     "comp_lz_ch04_betrothal_hall_screen_v1",
     "comp_lz_ch04_betrothal_hall_wall_s_v1",
     "comp_lz_interior_column_stub_v1",
-    "comp_lz_interior_north_wall_gongtang_v1",
+    "comp_lz_interior_north_wall_gongtang_v1_v2",
     "comp_lz_interior_side_wall_e_v1",
     "comp_lz_interior_side_wall_w_v1",
     "comp_lz_prop_official_desk_story_v1"
@@ -201,7 +201,7 @@
    "components": [
     {
      "assetType": "component",
-     "componentId": "comp_lz_interior_north_wall_gongtang_v1",
+     "componentId": "comp_lz_interior_north_wall_gongtang_v1_v2",
      "tileX": 1,
      "tileY": 0,
      "refId": "map_lz_ch04_betrothal_hall_v1_interior_north_wall_gongtang_v1_1_0"
@@ -2094,8 +2094,8 @@
   }
  ],
  "createdAt": 1782325200000,
- "updatedAt": 1791000000000,
- "version": 3,
+ "updatedAt": 1795892343486,
+ "version": 4,
  "story": {
   "storyId": "liangzhu",
   "chapterId": "ch04_ma_family_forces_marriage",

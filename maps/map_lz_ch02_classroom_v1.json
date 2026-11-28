@@ -46,7 +46,7 @@
     "comp_lz_ch02_classroom_ground_r3c1_v1",
     "comp_lz_ch02_classroom_ground_r3c2_v1",
     "comp_lz_ch02_classroom_ground_r3c3_v1",
-    "comp_lz_ch02_classroom_hall_north_wall_v1",
+    "comp_lz_ch02_classroom_hall_north_wall_v1_v2",
     "comp_lz_ch02_classroom_hall_wall_east_open_v1",
     "comp_lz_ch02_classroom_hall_wall_west_v1",
     "comp_lz_ch02_classroom_lectern_upper_v1",
@@ -254,7 +254,7 @@
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_ch02_classroom_hall_north_wall_v1",
+     "componentId": "comp_lz_ch02_classroom_hall_north_wall_v1_v2",
      "tileX": 2,
      "tileY": 0,
      "refId": "map_lz_ch02_classroom_v1_story_scene_plate"
@@ -3380,8 +3380,8 @@
   }
  ],
  "createdAt": 1782325200000,
- "updatedAt": 1790900000000,
- "version": 2,
+ "updatedAt": 1795892343486,
+ "version": 3,
  "story": {
   "storyId": "liangzhu",
   "chapterId": "ch02_classmates_three_years",

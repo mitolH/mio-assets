@@ -29,7 +29,7 @@
     "comp_lz_ch01_zhufu_pot_osmanthus_v2",
     "comp_lz_ch01_zhufu_side_wall_e_v2",
     "comp_lz_ch01_zhufu_side_wall_w_v2",
-    "comp_lz_ch01_zhufu_side_wing_v2",
+    "comp_lz_ch01_zhufu_side_wing_v2_v2",
     "comp_lz_ch01_zhufu_well_v2",
     "comp_lz_ch04_zhufu_hall_block_v1",
     "comp_lz_ch04_zhufu_hall_camphor_behind_hall_v1",
@@ -262,14 +262,14 @@
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_ch01_zhufu_side_wing_v2",
+     "componentId": "comp_lz_ch01_zhufu_side_wing_v2_v2",
      "tileX": 2,
      "tileY": 0,
      "refId": "map_lz_ch04_zhufu_hall_v1_home_wing_west"
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_ch01_zhufu_side_wing_v2",
+     "componentId": "comp_lz_ch01_zhufu_side_wing_v2_v2",
      "tileX": 35,
      "tileY": 0,
      "refId": "map_lz_ch04_zhufu_hall_v1_home_wing_east"
@@ -2244,8 +2244,8 @@
  "itemDefs": [],
  "teleports": [],
  "createdAt": 1782325200000,
- "updatedAt": 1791000000000,
- "version": 3,
+ "updatedAt": 1795892343486,
+ "version": 4,
  "story": {
   "storyId": "liangzhu",
   "chapterId": "ch04_ma_family_forces_marriage",

@@ -39,7 +39,7 @@
     "comp_lz_ch04_ma_courtyard_ground_r3c1_v1",
     "comp_lz_ch04_ma_courtyard_ground_r3c2_v1",
     "comp_lz_ch04_ma_courtyard_ground_r3c3_v1",
-    "comp_lz_ch04_ma_courtyard_high_wall_w_v1",
+    "comp_lz_ch04_ma_courtyard_high_wall_w_v1_v2",
     "comp_lz_ch04_ma_courtyard_lantern_pools_v1",
     "comp_lz_ch04_ma_courtyard_lantern_post_v1",
     "comp_lz_ch04_ma_courtyard_mounting_block_v1",
@@ -48,10 +48,10 @@
     "comp_lz_ch04_ma_courtyard_wall_e_end_v1",
     "comp_lz_ch04_ma_courtyard_wall_s_v1",
     "comp_lz_ch04_ma_courtyard_willow_v1",
-    "comp_lz_mafu_bazi_wall_e_v1",
-    "comp_lz_mafu_bazi_wall_w_v1",
-    "comp_lz_mafu_gatehouse_v1",
-    "comp_lz_mafu_high_wall_v1",
+    "comp_lz_mafu_bazi_wall_e_v1_v2",
+    "comp_lz_mafu_bazi_wall_w_v1_v2",
+    "comp_lz_mafu_gatehouse_v1_v2",
+    "comp_lz_mafu_high_wall_v1_v2",
     "comp_lz_prop_marriage_desk_story_v1"
    ],
    "spriteIds": [
@@ -208,14 +208,14 @@
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_ch04_ma_courtyard_high_wall_w_v1",
+     "componentId": "comp_lz_ch04_ma_courtyard_high_wall_w_v1_v2",
      "tileX": 0,
      "tileY": 0,
      "refId": "map_lz_ch04_ma_courtyard_v1_ch04_ma_courtyard_high_wall_w_v1_0_0"
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_mafu_high_wall_v1",
+     "componentId": "comp_lz_mafu_high_wall_v1_v2",
      "tileX": 29,
      "tileY": 0,
      "refId": "map_lz_ch04_ma_courtyard_v1_mafu_high_wall_v1_29_0"
@@ -229,21 +229,21 @@
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_mafu_bazi_wall_w_v1",
+     "componentId": "comp_lz_mafu_bazi_wall_w_v1_v2",
      "tileX": 9,
      "tileY": 7,
      "refId": "map_lz_ch04_ma_courtyard_v1_mafu_bazi_wall_w_v1_9_7"
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_mafu_bazi_wall_e_v1",
+     "componentId": "comp_lz_mafu_bazi_wall_e_v1_v2",
      "tileX": 29,
      "tileY": 7,
      "refId": "map_lz_ch04_ma_courtyard_v1_mafu_bazi_wall_e_v1_29_7"
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_mafu_gatehouse_v1",
+     "componentId": "comp_lz_mafu_gatehouse_v1_v2",
      "tileX": 14,
      "tileY": 0,
      "refId": "map_lz_ch04_ma_courtyard_v1_anchor_gatehouse",
@@ -4158,8 +4158,8 @@
  "itemDefs": [],
  "teleports": [],
  "createdAt": 1782325200000,
- "updatedAt": 1791000000000,
- "version": 2,
+ "updatedAt": 1795892343486,
+ "version": 3,
  "story": {
   "storyId": "liangzhu",
   "chapterId": "ch04_ma_family_forces_marriage",

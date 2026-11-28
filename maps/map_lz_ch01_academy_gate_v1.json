@@ -22,7 +22,7 @@
     "comp_lz_ch01_gate_decal_stepstone_v3",
     "comp_lz_ch01_gate_decal_stones_v3",
     "comp_lz_ch01_gate_eave_lantern_v3",
-    "comp_lz_ch01_gate_front_gate_v3",
+    "comp_lz_ch01_gate_front_gate_v3_v2",
     "comp_lz_ch01_gate_ground_bank_face_b_v3",
     "comp_lz_ch01_gate_ground_bank_face_v3",
     "comp_lz_ch01_gate_ground_bank_south_v3",
@@ -8847,7 +8847,7 @@
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_ch01_gate_front_gate_v3",
+     "componentId": "comp_lz_ch01_gate_front_gate_v3_v2",
      "tileX": 15,
      "tileY": 0,
      "refId": "map_lz_ch01_academy_gate_v1_academy_reference_front_gate"
@@ -10883,8 +10883,8 @@
   }
  ],
  "createdAt": 1782325200000,
- "updatedAt": 1790300000000,
- "version": 5,
+ "updatedAt": 1795892343486,
+ "version": 6,
  "story": {
   "storyId": "liangzhu",
   "chapterId": "ch01_yingtai_leaves_home",

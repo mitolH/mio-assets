@@ -50,7 +50,7 @@
     "comp_lz_ch01_gate_stone_steps_v3",
     "comp_lz_ch01_zhufu_block_v2",
     "comp_lz_ch01_zhufu_drying_rack_v2",
-    "comp_lz_ch01_zhufu_family_gate_v2",
+    "comp_lz_ch01_zhufu_family_gate_v2_v2",
     "comp_lz_ch01_zhufu_ground_basket_h_shade_v2",
     "comp_lz_ch01_zhufu_ground_basket_ha_v2",
     "comp_lz_ch01_zhufu_ground_basket_hb_v2",
@@ -68,7 +68,7 @@
     "comp_lz_ch01_zhufu_ground_diamond_edge_e_v2",
     "comp_lz_ch01_zhufu_ground_diamond_edge_w_v2",
     "comp_lz_ch01_zhufu_lotus_vat_v2",
-    "comp_lz_ch01_zhufu_main_hall_v2",
+    "comp_lz_ch01_zhufu_main_hall_v2_v2",
     "comp_lz_ch01_zhufu_plantain_v2",
     "comp_lz_ch01_zhufu_planter_v2",
     "comp_lz_ch01_zhufu_pot_orchid_v2",
@@ -76,7 +76,7 @@
     "comp_lz_ch01_zhufu_side_table_v2",
     "comp_lz_ch01_zhufu_side_wall_e_v2",
     "comp_lz_ch01_zhufu_side_wall_w_v2",
-    "comp_lz_ch01_zhufu_side_wing_v2",
+    "comp_lz_ch01_zhufu_side_wing_v2_v2",
     "comp_lz_ch01_zhufu_south_wall_v2",
     "comp_lz_ch01_zhufu_stone_bench_v2",
     "comp_lz_ch01_zhufu_wash_set_v2",
@@ -12642,7 +12642,7 @@
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_ch01_zhufu_main_hall_v2",
+     "componentId": "comp_lz_ch01_zhufu_main_hall_v2_v2",
      "tileX": 10,
      "tileY": 0,
      "refId": "map_lz_ch01_zhufu_courtyard_v1_home_main_hall"
@@ -12762,14 +12762,14 @@
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_ch01_zhufu_side_wing_v2",
+     "componentId": "comp_lz_ch01_zhufu_side_wing_v2_v2",
      "tileX": 2,
      "tileY": 0,
      "refId": "map_lz_ch01_zhufu_courtyard_v1_home_wing_west"
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_ch01_zhufu_side_wing_v2",
+     "componentId": "comp_lz_ch01_zhufu_side_wing_v2_v2",
      "tileX": 35,
      "tileY": 0,
      "refId": "map_lz_ch01_zhufu_courtyard_v1_home_wing_east"
@@ -13117,7 +13117,7 @@
     },
     {
      "assetType": "component",
-     "componentId": "comp_lz_ch01_zhufu_family_gate_v2",
+     "componentId": "comp_lz_ch01_zhufu_family_gate_v2_v2",
      "tileX": 18,
      "tileY": 27,
      "refId": "map_lz_ch01_zhufu_courtyard_v1_home_gate",
@@ -14078,8 +14078,8 @@
  "itemDefs": [],
  "teleports": [],
  "createdAt": 1782325200000,
- "updatedAt": 1790800000000,
- "version": 2,
+ "updatedAt": 1795892343486,
+ "version": 3,
  "story": {
   "storyId": "liangzhu",
   "chapterId": "ch01_yingtai_leaves_home",
