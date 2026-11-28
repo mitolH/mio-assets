@@ -1,7 +1,7 @@
 {
   "name": "mio-world-assets",
   "version": "1.0.0",
-  "updatedAt": 1795892260034,
+  "updatedAt": 1795892314521,
   "components": [
     {
       "id": "comp_academy_corridor_v1",
@@ -56941,6 +56941,152 @@
       "height": 96,
       "version": 1,
       "updatedAt": 1795892260034
+    },
+    {
+      "id": "comp_lz_ch01_zhufu_main_hall_v2_v2",
+      "name": "祝府正厅「清白堂」与内宅门廊 v2 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_ch01_zhufu_main_hall_v2_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "zhufu-courtyard-v2",
+        "song-jiangnan",
+        "tier-s",
+        "scene-zhufu",
+        "building",
+        "hall",
+        "正厅",
+        "门廊",
+        "song-style",
+        "bld-mech-v2",
+        "derived:comp_lz_ch01_zhufu_main_hall_v2"
+      ],
+      "width": 384,
+      "height": 272,
+      "version": 1,
+      "updatedAt": 1795892311215
+    },
+    {
+      "id": "comp_lz_ch01_zhufu_side_wing_v2_v2",
+      "name": "祝府厢房（山面朝院）v2 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_ch01_zhufu_side_wing_v2_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "zhufu-courtyard-v2",
+        "song-jiangnan",
+        "tier-a",
+        "scene-zhufu",
+        "building",
+        "wing",
+        "厢房",
+        "song-style",
+        "bld-mech-v2",
+        "derived:comp_lz_ch01_zhufu_side_wing_v2"
+      ],
+      "width": 112,
+      "height": 320,
+      "version": 1,
+      "updatedAt": 1795892311564
+    },
+    {
+      "id": "comp_lz_ch01_zhufu_family_gate_v2_v2",
+      "name": "祝府墙门（门楼·桃符）v2 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_ch01_zhufu_family_gate_v2_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "zhufu-courtyard-v2",
+        "song-jiangnan",
+        "tier-a",
+        "scene-zhufu",
+        "gate",
+        "墙门",
+        "门楼",
+        "桃符",
+        "bld-mech-v2",
+        "derived:comp_lz_ch01_zhufu_family_gate_v2"
+      ],
+      "width": 128,
+      "height": 96,
+      "version": 1,
+      "updatedAt": 1795892311765
+    },
+    {
+      "id": "comp_lz_ch01_gate_front_gate_v3_v2",
+      "name": "书院门屋（门匾「書院」）v3 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_ch01_gate_front_gate_v3_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "academy-gate-v3",
+        "song-jiangnan",
+        "tier-s",
+        "scene-reference-v1",
+        "gate",
+        "building",
+        "门屋",
+        "門匾",
+        "song-style",
+        "academy-reference-v1",
+        "bld-mech-v2",
+        "derived:comp_lz_ch01_gate_front_gate_v3"
+      ],
+      "width": 224,
+      "height": 256,
+      "version": 1,
+      "updatedAt": 1795892312141
+    },
+    {
+      "id": "comp_lz_ch02_classroom_hall_north_wall_v1_v2",
+      "name": "讲堂北墙剖视立面 v1 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_ch02_classroom_hall_north_wall_v1_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "classroom-v2",
+        "song-jiangnan",
+        "academy-plan-b",
+        "tier-a",
+        "scene-classroom",
+        "bld-mech-v2",
+        "derived:comp_lz_ch02_classroom_hall_north_wall_v1"
+      ],
+      "width": 400,
+      "height": 112,
+      "version": 1,
+      "updatedAt": 1795892313366
+    },
+    {
+      "id": "comp_lz_interior_north_wall_gongtang_v1_v2",
+      "name": "室内北墙（公堂匾） v1 · 精修 v2",
+      "category": "building",
+      "path": "components/building/comp_lz_interior_north_wall_gongtang_v1_v2.json",
+      "tags": [
+        "liangzhu",
+        "梁祝",
+        "liangzhu-story-v3",
+        "ch04-final",
+        "song-jiangnan",
+        "tier-a",
+        "scene-betrothal",
+        "bld-mech-v2",
+        "derived:comp_lz_interior_north_wall_gongtang_v1"
+      ],
+      "width": 672,
+      "height": 112,
+      "version": 1,
+      "updatedAt": 1795892314521
     }
   ],
   "maps": [
