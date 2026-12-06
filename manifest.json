@@ -1,7 +1,7 @@
 {
   "name": "mio-world-assets",
   "version": "1.0.0",
-  "updatedAt": 1795892343486,
+  "updatedAt": 1796517306794,
   "components": [
     {
       "id": "comp_academy_corridor_v1",
@@ -3698,8 +3698,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_down_f2_story_v1",
@@ -3720,8 +3720,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_down_f3_story_v1",
@@ -3742,8 +3742,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_down_f4_story_v1",
@@ -3764,8 +3764,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_left_f1_story_v1",
@@ -3786,8 +3786,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_left_f2_story_v1",
@@ -3808,8 +3808,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_left_f3_story_v1",
@@ -3830,8 +3830,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_left_f4_story_v1",
@@ -3852,8 +3852,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_right_f1_story_v1",
@@ -3874,8 +3874,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_right_f2_story_v1",
@@ -3896,8 +3896,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_right_f3_story_v1",
@@ -3918,8 +3918,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_right_f4_story_v1",
@@ -3940,8 +3940,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_down_f1_story_v1",
@@ -3962,8 +3962,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_down_f2_story_v1",
@@ -3984,8 +3984,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_down_f3_story_v1",
@@ -4006,8 +4006,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_down_f4_story_v1",
@@ -4028,8 +4028,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_left_f1_story_v1",
@@ -4050,8 +4050,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_left_f2_story_v1",
@@ -4072,8 +4072,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_left_f3_story_v1",
@@ -4094,8 +4094,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_left_f4_story_v1",
@@ -4116,8 +4116,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_right_f1_story_v1",
@@ -4138,8 +4138,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_right_f2_story_v1",
@@ -4160,8 +4160,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_right_f3_story_v1",
@@ -4182,8 +4182,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_right_f4_story_v1",
@@ -4204,8 +4204,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_up_f1_story_v1",
@@ -4226,8 +4226,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_up_f2_story_v1",
@@ -4248,8 +4248,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_up_f3_story_v1",
@@ -4270,8 +4270,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_walk_up_f4_story_v1",
@@ -4292,8 +4292,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_carter_idle_down_f1_story_v1",
@@ -6787,8 +6787,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_down_f2_story_v2",
@@ -6814,8 +6814,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_down_f3_story_v2",
@@ -6841,8 +6841,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_down_f4_story_v2",
@@ -6868,8 +6868,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_left_f1_story_v2",
@@ -6895,8 +6895,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790300000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_left_f2_story_v2",
@@ -6922,8 +6922,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790300000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_left_f3_story_v2",
@@ -6949,8 +6949,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790300000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_left_f4_story_v2",
@@ -6976,8 +6976,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790300000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_right_f1_story_v2",
@@ -7003,8 +7003,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790300000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_right_f2_story_v2",
@@ -7030,8 +7030,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790300000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_right_f3_story_v2",
@@ -7057,8 +7057,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790300000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_right_f4_story_v2",
@@ -7084,8 +7084,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790300000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_down_f1_story_v1",
@@ -7110,8 +7110,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_down_f2_story_v1",
@@ -7136,8 +7136,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_down_f3_story_v1",
@@ -7162,8 +7162,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_down_f4_story_v1",
@@ -7188,8 +7188,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_left_f1_story_v1",
@@ -7214,8 +7214,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_left_f2_story_v1",
@@ -7240,8 +7240,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_left_f3_story_v1",
@@ -7266,8 +7266,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_left_f4_story_v1",
@@ -7292,8 +7292,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_right_f1_story_v1",
@@ -7318,8 +7318,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_right_f2_story_v1",
@@ -7344,8 +7344,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_right_f3_story_v1",
@@ -7370,8 +7370,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_right_f4_story_v1",
@@ -7396,8 +7396,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_down_f1_story_v1",
@@ -7422,8 +7422,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_down_f2_story_v1",
@@ -7448,8 +7448,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_down_f3_story_v1",
@@ -7474,8 +7474,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_down_f4_story_v1",
@@ -7500,8 +7500,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_left_f1_story_v1",
@@ -7526,8 +7526,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_left_f2_story_v1",
@@ -7552,8 +7552,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_left_f3_story_v1",
@@ -7578,8 +7578,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_left_f4_story_v1",
@@ -7604,8 +7604,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_right_f1_story_v1",
@@ -7630,8 +7630,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_right_f2_story_v1",
@@ -7656,8 +7656,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_right_f3_story_v1",
@@ -7682,8 +7682,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_right_f4_story_v1",
@@ -7708,8 +7708,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_up_f1_story_v1",
@@ -7734,8 +7734,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_up_f2_story_v1",
@@ -7760,8 +7760,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_up_f3_story_v1",
@@ -7786,8 +7786,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_walk_up_f4_story_v1",
@@ -7812,8 +7812,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 2,
-      "updatedAt": 1791600000000
+      "version": 3,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_down_f1_story_v2",
@@ -7839,8 +7839,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_down_f2_story_v2",
@@ -7866,8 +7866,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_down_f3_story_v2",
@@ -7893,8 +7893,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_down_f4_story_v2",
@@ -7920,8 +7920,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_left_f1_story_v2",
@@ -7947,8 +7947,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_left_f2_story_v2",
@@ -7974,8 +7974,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_left_f3_story_v2",
@@ -8001,8 +8001,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_left_f4_story_v2",
@@ -8028,8 +8028,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_right_f1_story_v2",
@@ -8055,8 +8055,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_right_f2_story_v2",
@@ -8082,8 +8082,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_right_f3_story_v2",
@@ -8109,8 +8109,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_right_f4_story_v2",
@@ -8136,8 +8136,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_up_f1_story_v2",
@@ -8163,8 +8163,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_up_f2_story_v2",
@@ -8190,8 +8190,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_up_f3_story_v2",
@@ -8217,8 +8217,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_walk_up_f4_story_v2",
@@ -8244,8 +8244,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 4,
-      "updatedAt": 1790200000000
+      "version": 5,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangzhu_dual_butterflies_idle_f1_v4",
@@ -12556,8 +12556,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_down_f2_story_v1",
@@ -12579,8 +12579,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_down_f3_story_v1",
@@ -12602,8 +12602,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_down_f4_story_v1",
@@ -12625,8 +12625,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_left_f1_story_v1",
@@ -12648,8 +12648,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_left_f2_story_v1",
@@ -12671,8 +12671,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_left_f3_story_v1",
@@ -12694,8 +12694,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_left_f4_story_v1",
@@ -12717,8 +12717,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_right_f1_story_v1",
@@ -12740,8 +12740,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_right_f2_story_v1",
@@ -12763,8 +12763,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_right_f3_story_v1",
@@ -12786,8 +12786,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_right_f4_story_v1",
@@ -12809,8 +12809,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_down_f1_story_v1",
@@ -12832,8 +12832,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_down_f2_story_v1",
@@ -12855,8 +12855,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_down_f3_story_v1",
@@ -12878,8 +12878,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_down_f4_story_v1",
@@ -12901,8 +12901,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_left_f1_story_v1",
@@ -12924,8 +12924,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_left_f2_story_v1",
@@ -12947,8 +12947,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_left_f3_story_v1",
@@ -12970,8 +12970,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_left_f4_story_v1",
@@ -12993,8 +12993,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_right_f1_story_v1",
@@ -13016,8 +13016,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_right_f2_story_v1",
@@ -13039,8 +13039,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_right_f3_story_v1",
@@ -13062,8 +13062,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_right_f4_story_v1",
@@ -13085,8 +13085,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_up_f1_story_v1",
@@ -13108,8 +13108,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_up_f2_story_v1",
@@ -13131,8 +13131,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_up_f3_story_v1",
@@ -13154,8 +13154,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_walk_up_f4_story_v1",
@@ -13177,8 +13177,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_old_man_idle_down_f1_story_v1",
@@ -15160,8 +15160,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_down_f2_story_v1",
@@ -15183,8 +15183,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_down_f3_story_v1",
@@ -15206,8 +15206,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_down_f4_story_v1",
@@ -15229,8 +15229,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_left_f1_story_v1",
@@ -15252,8 +15252,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_left_f2_story_v1",
@@ -15275,8 +15275,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_left_f3_story_v1",
@@ -15298,8 +15298,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_left_f4_story_v1",
@@ -15321,8 +15321,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_right_f1_story_v1",
@@ -15344,8 +15344,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_right_f2_story_v1",
@@ -15367,8 +15367,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_right_f3_story_v1",
@@ -15390,8 +15390,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_right_f4_story_v1",
@@ -15413,8 +15413,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_down_f1_story_v1",
@@ -15436,8 +15436,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_down_f2_story_v1",
@@ -15459,8 +15459,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_down_f3_story_v1",
@@ -15482,8 +15482,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_down_f4_story_v1",
@@ -15505,8 +15505,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_left_f1_story_v1",
@@ -15528,8 +15528,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_left_f2_story_v1",
@@ -15551,8 +15551,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_left_f3_story_v1",
@@ -15574,8 +15574,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_left_f4_story_v1",
@@ -15597,8 +15597,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_right_f1_story_v1",
@@ -15620,8 +15620,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_right_f2_story_v1",
@@ -15643,8 +15643,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_right_f3_story_v1",
@@ -15666,8 +15666,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_right_f4_story_v1",
@@ -15689,8 +15689,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_up_f1_story_v1",
@@ -15712,8 +15712,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_up_f2_story_v1",
@@ -15735,8 +15735,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_up_f3_story_v1",
@@ -15758,8 +15758,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_walk_up_f4_story_v1",
@@ -15781,8 +15781,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_servant_idle_down_f1_story_v1",
@@ -20024,8 +20024,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_down_f2_story_v1",
@@ -20047,8 +20047,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_down_f3_story_v1",
@@ -20070,8 +20070,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_down_f4_story_v1",
@@ -20093,8 +20093,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_left_f1_story_v1",
@@ -20116,8 +20116,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_left_f2_story_v1",
@@ -20139,8 +20139,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_left_f3_story_v1",
@@ -20162,8 +20162,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_left_f4_story_v1",
@@ -20185,8 +20185,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_right_f1_story_v1",
@@ -20208,8 +20208,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_right_f2_story_v1",
@@ -20231,8 +20231,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_right_f3_story_v1",
@@ -20254,8 +20254,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_right_f4_story_v1",
@@ -20277,8 +20277,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_down_f1_story_v1",
@@ -20300,8 +20300,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_down_f2_story_v1",
@@ -20323,8 +20323,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_down_f3_story_v1",
@@ -20346,8 +20346,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_down_f4_story_v1",
@@ -20369,8 +20369,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_left_f1_story_v1",
@@ -20392,8 +20392,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_left_f2_story_v1",
@@ -20415,8 +20415,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_left_f3_story_v1",
@@ -20438,8 +20438,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_left_f4_story_v1",
@@ -20461,8 +20461,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_right_f1_story_v1",
@@ -20484,8 +20484,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_right_f2_story_v1",
@@ -20507,8 +20507,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_right_f3_story_v1",
@@ -20530,8 +20530,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_right_f4_story_v1",
@@ -20553,8 +20553,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_up_f1_story_v1",
@@ -20576,8 +20576,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_up_f2_story_v1",
@@ -20599,8 +20599,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_up_f3_story_v1",
@@ -20622,8 +20622,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_walk_up_f4_story_v1",
@@ -20645,8 +20645,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1791600000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_wedding_bearer_idle_down_f1_story_v1",
@@ -24503,8 +24503,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_down_f2_story_v1",
@@ -24525,8 +24525,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_down_f3_story_v1",
@@ -24547,8 +24547,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_down_f4_story_v1",
@@ -24569,8 +24569,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_left_f1_story_v1",
@@ -24591,8 +24591,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_left_f2_story_v1",
@@ -24613,8 +24613,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_left_f3_story_v1",
@@ -24635,8 +24635,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_left_f4_story_v1",
@@ -24657,8 +24657,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_right_f1_story_v1",
@@ -24679,8 +24679,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_right_f2_story_v1",
@@ -24701,8 +24701,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_right_f3_story_v1",
@@ -24723,8 +24723,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_right_f4_story_v1",
@@ -24745,8 +24745,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790300000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_down_f1_story_v1",
@@ -24767,8 +24767,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_down_f2_story_v1",
@@ -24789,8 +24789,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_down_f3_story_v1",
@@ -24811,8 +24811,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_down_f4_story_v1",
@@ -24833,8 +24833,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_left_f1_story_v1",
@@ -24855,8 +24855,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_left_f2_story_v1",
@@ -24877,8 +24877,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_left_f3_story_v1",
@@ -24899,8 +24899,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_left_f4_story_v1",
@@ -24921,8 +24921,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_right_f1_story_v1",
@@ -24943,8 +24943,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_right_f2_story_v1",
@@ -24965,8 +24965,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_right_f3_story_v1",
@@ -24987,8 +24987,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_right_f4_story_v1",
@@ -25009,8 +25009,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_up_f1_story_v1",
@@ -25031,8 +25031,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_up_f2_story_v1",
@@ -25053,8 +25053,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_up_f3_story_v1",
@@ -25075,8 +25075,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_walk_up_f4_story_v1",
@@ -25097,8 +25097,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1790200000000
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_mother_idle_down_f1_story_v1",
@@ -53252,8 +53252,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_up_f2_story_v1",
@@ -53274,8 +53274,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_up_f3_story_v1",
@@ -53296,8 +53296,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_boatman_idle_up_f4_story_v1",
@@ -53318,8 +53318,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_carter_idle_up_f1_story_v1",
@@ -53613,8 +53613,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_up_f2_story_v2",
@@ -53640,8 +53640,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_up_f3_story_v2",
@@ -53667,8 +53667,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_idle_up_f4_story_v2",
@@ -53694,8 +53694,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_butterfly_idle_up_f1_story_v1",
@@ -53816,8 +53816,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_up_f2_story_v1",
@@ -53842,8 +53842,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_up_f3_story_v1",
@@ -53868,8 +53868,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_liangshanbo_sick_idle_up_f4_story_v1",
@@ -53894,8 +53894,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_ma_guard_idle_up_f1_story_v1",
@@ -54557,8 +54557,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_up_f2_story_v1",
@@ -54580,8 +54580,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_up_f3_story_v1",
@@ -54603,8 +54603,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_mulberry_picker_idle_up_f4_story_v1",
@@ -54626,8 +54626,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_old_man_idle_up_f1_story_v1",
@@ -54929,8 +54929,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_up_f2_story_v1",
@@ -54952,8 +54952,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_up_f3_story_v1",
@@ -54975,8 +54975,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_pedlar_idle_up_f4_story_v1",
@@ -54998,8 +54998,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_servant_idle_up_f1_story_v1",
@@ -55649,8 +55649,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_up_f2_story_v1",
@@ -55672,8 +55672,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_up_f3_story_v1",
@@ -55695,8 +55695,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_washerwoman_idle_up_f4_story_v1",
@@ -55718,8 +55718,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_wedding_bearer_idle_up_f1_story_v1",
@@ -56288,8 +56288,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_up_f2_story_v1",
@@ -56310,8 +56310,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_up_f3_story_v1",
@@ -56332,8 +56332,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_maid_idle_up_f4_story_v1",
@@ -56354,8 +56354,8 @@
       ],
       "width": 48,
       "height": 96,
-      "version": 1,
-      "updatedAt": 1795601287464
+      "version": 2,
+      "updatedAt": 1796517306794
     },
     {
       "id": "comp_zhufu_mother_idle_up_f1_story_v1",
